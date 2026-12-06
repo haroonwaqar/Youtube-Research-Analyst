@@ -100,3 +100,7 @@ Building and scaling this application required balancing speed, resource constra
 - **The Decision:** Migrated transcript extraction to **Apify's YouTube Transcript Scraper** via the official `apify-client`. 
 - **The Impact:** Outsourced the scraping to a robust, premium residential proxy network that gracefully handles IP rotation and captcha solving, permanently bypassing YouTube's bot detection.
 
+
+## MIT License
+
+Copyright (c) 2026 Haroon Waqar
